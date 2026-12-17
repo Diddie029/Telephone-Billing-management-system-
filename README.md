@@ -1,4 +1,3 @@
 This is a Telephone Billing management system built using python 
 
-Allows service providers to track their daily expenditures of their customers within their network 
-
+Allows service providers to track their daily expenditures of their customers within their network.
